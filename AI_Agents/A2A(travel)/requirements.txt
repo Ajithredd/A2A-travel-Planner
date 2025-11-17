@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+a2a-sdk[http-server]
+requests
+pydantic
+python-dotenv
+google-generativeai
+streamlit
